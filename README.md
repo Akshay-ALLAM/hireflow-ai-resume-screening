@@ -8,6 +8,8 @@ This portfolio project shows how a hiring team can collect a resume from a web f
 
 ## Demo
 
+Narrated walkthrough (AI voice): [English](demo/walkthrough-en.mp4) | [Français, voix IA](demo/walkthrough-fr.mp4)
+
 ![HireFlow AI resume screening demo](demo/hireflow-ai-demo-redacted.svg)
 
 The demo cycles through the live recording stages: form submit (PII covered), application received, n8n workflow executing, and the Gmail candidate email.
